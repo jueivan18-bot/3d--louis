@@ -1,0 +1,7 @@
+{
+  "name": "Gemini 3 Particle Skeleton Engine",
+  "description": "Real-time human-to-skeleton particle rendering engine using MediaPipe and Three.js. Converts webcam video into a dynamic, volumetric particle simulation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
